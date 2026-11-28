@@ -1,0 +1,6 @@
+id,person_id,hazard_classes,valid_from,valid_until
+eval-a-tr-ok,eval-a-ok,FLAMMABLE,2025-01-01,2026-12-31
+eval-a-tr-expired,eval-a-expired,FLAMMABLE,2025-01-01,2025-12-31
+eval-a-tr-wrongclass,eval-a-wrongclass,GENERAL,2025-01-01,2026-12-31
+eval-a-tr-unauthorized,eval-a-unauthorized,FLAMMABLE,2025-01-01,2026-12-31
+eval-a-tr-banned,eval-a-banned,FLAMMABLE,2025-01-01,2026-12-31

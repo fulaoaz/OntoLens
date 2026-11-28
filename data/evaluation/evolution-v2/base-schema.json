@@ -1,0 +1,106 @@
+{
+  "version": "ontolens-ontology-1",
+  "types": [
+    {
+      "identifier": "Person",
+      "label": "人员",
+      "description": "提出领用或具备授权的主体"
+    },
+    {
+      "identifier": "Chemical",
+      "label": "物料",
+      "description": "具有危害类别和单次限制的物料"
+    },
+    {
+      "identifier": "HazardClass",
+      "label": "危害类别",
+      "description": "教学演示中的类别标识"
+    },
+    {
+      "identifier": "Lot",
+      "label": "批次",
+      "description": "具有库存和状态的物料批次"
+    },
+    {
+      "identifier": "StorageZone",
+      "label": "柜位",
+      "description": "允许存放特定类别的目标位置"
+    },
+    {
+      "identifier": "Policy",
+      "label": "制度/规则",
+      "description": "带版本、生效期和来源的约束"
+    },
+    {
+      "identifier": "Request",
+      "label": "领用申请",
+      "description": "一条历史回放或旁路核验申请"
+    },
+    {
+      "identifier": "Decision",
+      "label": "程序决定",
+      "description": "四种确定性结果或人工复核状态"
+    },
+    {
+      "identifier": "Evidence",
+      "label": "证据片段",
+      "description": "带 source_id、定位和哈希的原始片段"
+    }
+  ],
+  "relations": [
+    {
+      "identifier": "authorized_for",
+      "label": "授权类别",
+      "subject_type": "Person",
+      "object_type": "HazardClass",
+      "description": "人员在证据和有效期范围内具备类别授权"
+    },
+    {
+      "identifier": "lot_of",
+      "label": "批次对应物料",
+      "subject_type": "Lot",
+      "object_type": "Chemical",
+      "description": "批次归属的物料"
+    },
+    {
+      "identifier": "has_hazard",
+      "label": "物料危害类别",
+      "subject_type": "Chemical",
+      "object_type": "HazardClass",
+      "description": "物料的教学危害类别"
+    },
+    {
+      "identifier": "allows_class",
+      "label": "柜位允许类别",
+      "subject_type": "StorageZone",
+      "object_type": "HazardClass",
+      "description": "柜位接受的类别"
+    },
+    {
+      "identifier": "supported_by",
+      "label": "来源支持",
+      "subject_type": "Policy",
+      "object_type": "Evidence",
+      "description": "制度/关系由来源片段支持"
+    },
+    {
+      "identifier": "constrains",
+      "label": "制度约束",
+      "subject_type": "Policy",
+      "object_type": "Request",
+      "description": "制度或规则影响申请核验"
+    },
+    {
+      "identifier": "decides",
+      "label": "决定申请",
+      "subject_type": "Decision",
+      "object_type": "Request",
+      "description": "确定性程序决定一条申请"
+    }
+  ],
+  "alignment": {
+    "status": "synthetic_demo",
+    "external_standard": null,
+    "notice": "当前 schema 是教学演示模型；未对齐任何真实行业规范或标准体系"
+  }
+}

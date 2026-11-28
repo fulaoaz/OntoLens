@@ -1,0 +1,3 @@
+id,person_id,hazard_classes,valid_from,valid_until
+asym-dev-toxic-tr-ok,asym-dev-toxic-ok,TOXIC,2025-01-01,2026-12-31
+asym-dev-toxic-tr-unauthorized,asym-dev-toxic-unauthorized,TOXIC,2025-01-01,2026-12-31

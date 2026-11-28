@@ -1,0 +1,6 @@
+id,person_id,hazard_classes,valid_from,valid_until
+dev-a-tr-ok,dev-a-ok,BASE,2025-01-01,2026-12-31
+dev-a-tr-expired,dev-a-expired,BASE,2025-01-01,2025-12-31
+dev-a-tr-wrongclass,dev-a-wrongclass,GENERAL,2025-01-01,2026-12-31
+dev-a-tr-unauthorized,dev-a-unauthorized,BASE,2025-01-01,2026-12-31
+dev-a-tr-banned,dev-a-banned,BASE,2025-01-01,2026-12-31

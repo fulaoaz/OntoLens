@@ -1,0 +1,88 @@
+{
+  "catalog": {
+    "people": {
+      "dev-b-ok": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "TOXIC"
+        ]
+      },
+      "dev-b-missing": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "TOXIC"
+        ]
+      },
+      "dev-b-expired": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "TOXIC"
+        ]
+      },
+      "dev-b-wrongclass": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "TOXIC"
+        ]
+      },
+      "dev-b-unauthorized": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "GENERAL"
+        ]
+      },
+      "dev-b-banned": {
+        "role": "teacher",
+        "banned": true,
+        "classes": [
+          "TOXIC"
+        ]
+      }
+    },
+    "chemicals": {
+      "dev-b-material": {
+        "hazard_class": "TOXIC",
+        "per_issue_limit": 100,
+        "unit": "mL"
+      }
+    },
+    "lots": {
+      "dev-b-lot": {
+        "chemical_id": "dev-b-material",
+        "on_hand": 1000,
+        "status": "available"
+      },
+      "dev-b-expired-lot": {
+        "chemical_id": "dev-b-material",
+        "on_hand": 1000,
+        "status": "expired"
+      }
+    },
+    "cabinets": {
+      "dev-b-cabinet": {
+        "allowed_classes": [
+          "TOXIC"
+        ]
+      }
+    }
+  },
+  "issues": {
+    "dev-b-ok": [],
+    "dev-b-missing": [],
+    "dev-b-expired": [],
+    "dev-b-wrongclass": [],
+    "dev-b-unauthorized": [],
+    "dev-b-banned": []
+  },
+  "validity": {},
+  "person_evidence": {},
+  "provenance": {},
+  "rules": "deny_students: false\nincompatible_pairs:\n- - FLAMMABLE\n  - OXIDIZER\n- - ACID\n  - BASE\nsession_incompatibility: true\nstudent_fraction: 0.5\nversion: evolution-synthetic-rules-1\n",
+  "mode": "synthetic_demo",
+  "schema_version": "ontolens-snapshot-1"
+}

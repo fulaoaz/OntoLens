@@ -1,0 +1,3 @@
+id,person_id,hazard_classes,valid_from,valid_until
+asym-gen-tr-ok,asym-gen-ok,GENERAL,2025-01-01,2026-12-31
+asym-gen-tr-unauthorized,asym-gen-unauthorized,GENERAL,2025-01-01,2026-12-31

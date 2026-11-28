@@ -1,0 +1,96 @@
+{
+  "catalog": {
+    "people": {
+      "asym-flam-ok": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "FLAMMABLE"
+        ]
+      },
+      "asym-flam-unauthorized": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "GENERAL"
+        ]
+      },
+      "asym-flam-missing-1": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "FLAMMABLE"
+        ]
+      },
+      "asym-flam-missing-2": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "FLAMMABLE"
+        ]
+      },
+      "asym-flam-expired-1": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "FLAMMABLE"
+        ]
+      },
+      "asym-flam-expired-2": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "FLAMMABLE"
+        ]
+      },
+      "asym-flam-wrongclass-1": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "FLAMMABLE"
+        ]
+      }
+    },
+    "chemicals": {
+      "asym-flam-material": {
+        "hazard_class": "FLAMMABLE",
+        "per_issue_limit": 100,
+        "unit": "mL"
+      }
+    },
+    "lots": {
+      "asym-flam-lot": {
+        "chemical_id": "asym-flam-material",
+        "on_hand": 1000,
+        "status": "available"
+      },
+      "asym-flam-expired-lot": {
+        "chemical_id": "asym-flam-material",
+        "on_hand": 1000,
+        "status": "expired"
+      }
+    },
+    "cabinets": {
+      "asym-flam-cabinet": {
+        "allowed_classes": [
+          "FLAMMABLE"
+        ]
+      }
+    }
+  },
+  "issues": {
+    "asym-flam-ok": [],
+    "asym-flam-unauthorized": [],
+    "asym-flam-missing-1": [],
+    "asym-flam-missing-2": [],
+    "asym-flam-expired-1": [],
+    "asym-flam-expired-2": [],
+    "asym-flam-wrongclass-1": []
+  },
+  "validity": {},
+  "person_evidence": {},
+  "provenance": {},
+  "rules": "deny_students: false\nincompatible_pairs:\n- - FLAMMABLE\n  - OXIDIZER\n- - ACID\n  - BASE\nsession_incompatibility: true\nstudent_fraction: 0.5\nversion: evolution-synthetic-rules-1\n",
+  "mode": "synthetic_demo",
+  "schema_version": "ontolens-snapshot-1"
+}

@@ -1,0 +1,6 @@
+id,person_id,hazard_classes,valid_from,valid_until
+asym-flam-tr-ok,asym-flam-ok,FLAMMABLE,2025-01-01,2026-12-31
+asym-flam-tr-unauthorized,asym-flam-unauthorized,FLAMMABLE,2025-01-01,2026-12-31
+asym-flam-expired-1-tr,asym-flam-expired-1,FLAMMABLE,2025-01-01,2025-12-31
+asym-flam-expired-2-tr,asym-flam-expired-2,FLAMMABLE,2025-01-01,2025-12-31
+asym-flam-wrongclass-1-tr,asym-flam-wrongclass-1,GENERAL,2025-01-01,2026-12-31

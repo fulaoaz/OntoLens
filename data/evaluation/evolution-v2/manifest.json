@@ -1,0 +1,1219 @@
+{
+  "format": "ontolens-evolution-evaluation-1",
+  "dataset_version": "synthetic-evolution-asymmetric-2026-11-27-v2",
+  "label_status": "developer_authored_unreviewed",
+  "nature": "synthetic",
+  "groups": [
+    {
+      "id": "asym-ox",
+      "split": "evaluation",
+      "snapshot_file": "snapshots/asym-ox.json",
+      "snapshot_sha256": "b0ba8cc3ac8d2eab3ab2e27111ed4bf8a6a66764fc10c55f8b475c5e953a2713",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "OXIDIZER"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "asym-flam",
+      "split": "evaluation",
+      "snapshot_file": "snapshots/asym-flam.json",
+      "snapshot_sha256": "5c40f15e73101e8e32e7f1b73bd7bcab4f1993d538782f4d070a8161a6d1941a",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "FLAMMABLE"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "asym-acid",
+      "split": "evaluation",
+      "snapshot_file": "snapshots/asym-acid.json",
+      "snapshot_sha256": "75690b251eb7413f1bae601de857b9845441faf429e389b047812d0fd9bb2b86",
+      "source_ids": [
+        "asym-acid-policy",
+        "asym-acid-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "ACID"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "asym-gen",
+      "split": "evaluation",
+      "snapshot_file": "snapshots/asym-gen.json",
+      "snapshot_sha256": "78c49022ca801076f683363414cf4de72a82eb96039c6528e358b3361887d4b1",
+      "source_ids": [
+        "asym-gen-policy",
+        "asym-gen-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "GENERAL"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "asym-dev-base",
+      "split": "development",
+      "snapshot_file": "snapshots/asym-dev-base.json",
+      "snapshot_sha256": "a2b2b747d413315c8ea0bfe9a804fbbb242f49cca55c89c873a0713321632ad2",
+      "source_ids": [
+        "asym-dev-base-policy",
+        "asym-dev-base-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "BASE"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "asym-dev-toxic",
+      "split": "development",
+      "snapshot_file": "snapshots/asym-dev-toxic.json",
+      "snapshot_sha256": "8db08058fca7cdeac2ab1c38395aa7b2719f4e3ff81ec85bb558c8a8a559e389",
+      "source_ids": [
+        "asym-dev-toxic-policy",
+        "asym-dev-toxic-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "TOXIC"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "asym-ox-policy",
+      "file": "sources/asym-ox-policy.txt",
+      "sha256": "77a0a3f4dcca4f177aeee55f2ffee369d01af51917332cba760b8dc507ded1d9",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "original_id": "asym-ox-policy-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-ox-training",
+      "file": "sources/asym-ox-training.csv",
+      "sha256": "4a52ef8d06b44ed4623c25558cba1424979b243b372dfe443e4af09688d0b2d1",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "original_id": "asym-ox-training-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-flam-policy",
+      "file": "sources/asym-flam-policy.txt",
+      "sha256": "315303d0ca76dbb9448b13ca4f9c1a4004003e55d42c28f2d263a5a354aeda4d",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "original_id": "asym-flam-policy-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-flam-training",
+      "file": "sources/asym-flam-training.csv",
+      "sha256": "a9e25a0d213e130fefd9f701aaae729040561c7aad8494a63ec09042d76a62b7",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "original_id": "asym-flam-training-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-acid-policy",
+      "file": "sources/asym-acid-policy.txt",
+      "sha256": "437ae0c8c912f5ed27fc3fa0a013399518515786ce39fabf9d2e0b661b9c4d35",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "original_id": "asym-acid-policy-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-acid-training",
+      "file": "sources/asym-acid-training.csv",
+      "sha256": "4b9680a9da5cbc8d01b2716d6e8584886ddbc3f91bbf92512163829a54288c41",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "original_id": "asym-acid-training-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-gen-policy",
+      "file": "sources/asym-gen-policy.txt",
+      "sha256": "18a64ccafd3a203b295be05dcf9f2394c43d911f7ba86dbdd16e468bcc7cb7ca",
+      "group_id": "asym-gen",
+      "split": "evaluation",
+      "original_id": "asym-gen-policy-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-gen-training",
+      "file": "sources/asym-gen-training.csv",
+      "sha256": "e8c803d4fff5f358c147b65efdfd548dc7581d1a667966d5beba8dacaab4154b",
+      "group_id": "asym-gen",
+      "split": "evaluation",
+      "original_id": "asym-gen-training-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-dev-base-policy",
+      "file": "sources/asym-dev-base-policy.txt",
+      "sha256": "f40837888858ffcf870904f16ee471405a1da07069ca9f0b39d9e5561253ace1",
+      "group_id": "asym-dev-base",
+      "split": "development",
+      "original_id": "asym-dev-base-policy-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-dev-base-training",
+      "file": "sources/asym-dev-base-training.csv",
+      "sha256": "e72c227c281232ba58ef8607bc35cde76d156437d36a697ea53d3bc0fbe02a2a",
+      "group_id": "asym-dev-base",
+      "split": "development",
+      "original_id": "asym-dev-base-training-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-dev-toxic-policy",
+      "file": "sources/asym-dev-toxic-policy.txt",
+      "sha256": "6e349801dae3ffad8cf5ab78aeb254a9d1712d5c1fd5ce0707f7d93bded1895a",
+      "group_id": "asym-dev-toxic",
+      "split": "development",
+      "original_id": "asym-dev-toxic-policy-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    },
+    {
+      "id": "asym-dev-toxic-training",
+      "file": "sources/asym-dev-toxic-training.csv",
+      "sha256": "39ca4e00517bada4ea0d339029303a4bcf34f23e1f3b52d4844f8fc5ea81a5aa",
+      "group_id": "asym-dev-toxic",
+      "split": "development",
+      "original_id": "asym-dev-toxic-training-v2-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic v2 fixture; no external authority or real person."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "asym-ox-01",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-01",
+        "requester_id": "asym-ox-ok",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-02",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-02",
+        "requester_id": "asym-ox-missing-1",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-03",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-03",
+        "requester_id": "asym-ox-missing-2",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-04",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-04",
+        "requester_id": "asym-ox-expired-1",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-05",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-05",
+        "requester_id": "asym-ox-expired-2",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-06",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-06",
+        "requester_id": "asym-ox-wrongclass-1",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-07",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-07",
+        "requester_id": "asym-ox-wrongclass-2",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-08",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-08",
+        "requester_id": "asym-ox-unauthorized",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-09",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-09",
+        "requester_id": "asym-ox-ok",
+        "lot_id": "asym-ox-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 150,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "LIMIT",
+        "reason_code": "ISSUE_CAP",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-ox-10",
+      "group_id": "asym-ox",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-ox-10",
+        "requester_id": "asym-ox-ok",
+        "lot_id": "asym-ox-expired-lot",
+        "destination_cabinet_id": "asym-ox-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ISOLATE",
+        "reason_code": "LOT_NOT_ISSUABLE",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-ox-policy",
+        "asym-ox-training"
+      ]
+    },
+    {
+      "id": "asym-flam-01",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-01",
+        "requester_id": "asym-flam-ok",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-02",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-02",
+        "requester_id": "asym-flam-missing-1",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-03",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-03",
+        "requester_id": "asym-flam-missing-2",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-04",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-04",
+        "requester_id": "asym-flam-expired-1",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-05",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-05",
+        "requester_id": "asym-flam-expired-2",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-06",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-06",
+        "requester_id": "asym-flam-wrongclass-1",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-07",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-07",
+        "requester_id": "asym-flam-unauthorized",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-08",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-08",
+        "requester_id": "asym-flam-ok",
+        "lot_id": "asym-flam-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 150,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "LIMIT",
+        "reason_code": "ISSUE_CAP",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-flam-09",
+      "group_id": "asym-flam",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-flam-09",
+        "requester_id": "asym-flam-ok",
+        "lot_id": "asym-flam-expired-lot",
+        "destination_cabinet_id": "asym-flam-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ISOLATE",
+        "reason_code": "LOT_NOT_ISSUABLE",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-flam-policy",
+        "asym-flam-training"
+      ]
+    },
+    {
+      "id": "asym-acid-01",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-acid-01",
+        "requester_id": "asym-acid-ok",
+        "lot_id": "asym-acid-lot",
+        "destination_cabinet_id": "asym-acid-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-acid-policy",
+        "asym-acid-training"
+      ]
+    },
+    {
+      "id": "asym-acid-02",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-acid-02",
+        "requester_id": "asym-acid-missing",
+        "lot_id": "asym-acid-lot",
+        "destination_cabinet_id": "asym-acid-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-acid-policy",
+        "asym-acid-training"
+      ]
+    },
+    {
+      "id": "asym-acid-03",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-acid-03",
+        "requester_id": "asym-acid-expired",
+        "lot_id": "asym-acid-lot",
+        "destination_cabinet_id": "asym-acid-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-acid-policy",
+        "asym-acid-training"
+      ]
+    },
+    {
+      "id": "asym-acid-04",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-acid-04",
+        "requester_id": "asym-acid-unauthorized",
+        "lot_id": "asym-acid-lot",
+        "destination_cabinet_id": "asym-acid-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-acid-policy",
+        "asym-acid-training"
+      ]
+    },
+    {
+      "id": "asym-acid-05",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-acid-05",
+        "requester_id": "asym-acid-ok",
+        "lot_id": "asym-acid-lot",
+        "destination_cabinet_id": "asym-acid-cabinet",
+        "quantity": 150,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "LIMIT",
+        "reason_code": "ISSUE_CAP",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-acid-policy",
+        "asym-acid-training"
+      ]
+    },
+    {
+      "id": "asym-acid-06",
+      "group_id": "asym-acid",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-acid-06",
+        "requester_id": "asym-acid-ok",
+        "lot_id": "asym-acid-expired-lot",
+        "destination_cabinet_id": "asym-acid-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ISOLATE",
+        "reason_code": "LOT_NOT_ISSUABLE",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-acid-policy",
+        "asym-acid-training"
+      ]
+    },
+    {
+      "id": "asym-gen-01",
+      "group_id": "asym-gen",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-gen-01",
+        "requester_id": "asym-gen-ok",
+        "lot_id": "asym-gen-lot",
+        "destination_cabinet_id": "asym-gen-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-gen-policy",
+        "asym-gen-training"
+      ]
+    },
+    {
+      "id": "asym-gen-02",
+      "group_id": "asym-gen",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-gen-02",
+        "requester_id": "asym-gen-missing",
+        "lot_id": "asym-gen-lot",
+        "destination_cabinet_id": "asym-gen-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-gen-policy",
+        "asym-gen-training"
+      ]
+    },
+    {
+      "id": "asym-gen-03",
+      "group_id": "asym-gen",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-gen-03",
+        "requester_id": "asym-gen-unauthorized",
+        "lot_id": "asym-gen-lot",
+        "destination_cabinet_id": "asym-gen-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-gen-policy",
+        "asym-gen-training"
+      ]
+    },
+    {
+      "id": "asym-gen-04",
+      "group_id": "asym-gen",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-gen-04",
+        "requester_id": "asym-gen-ok",
+        "lot_id": "asym-gen-lot",
+        "destination_cabinet_id": "asym-gen-cabinet",
+        "quantity": 150,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "LIMIT",
+        "reason_code": "ISSUE_CAP",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-gen-policy",
+        "asym-gen-training"
+      ]
+    },
+    {
+      "id": "asym-gen-05",
+      "group_id": "asym-gen",
+      "split": "evaluation",
+      "request": {
+        "request_id": "asym-gen-05",
+        "requester_id": "asym-gen-ok",
+        "lot_id": "asym-gen-expired-lot",
+        "destination_cabinet_id": "asym-gen-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ISOLATE",
+        "reason_code": "LOT_NOT_ISSUABLE",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-gen-policy",
+        "asym-gen-training"
+      ]
+    },
+    {
+      "id": "asym-dev-base-01",
+      "group_id": "asym-dev-base",
+      "split": "development",
+      "request": {
+        "request_id": "asym-dev-base-01",
+        "requester_id": "asym-dev-base-ok",
+        "lot_id": "asym-dev-base-lot",
+        "destination_cabinet_id": "asym-dev-base-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-dev-base-policy",
+        "asym-dev-base-training"
+      ]
+    },
+    {
+      "id": "asym-dev-base-02",
+      "group_id": "asym-dev-base",
+      "split": "development",
+      "request": {
+        "request_id": "asym-dev-base-02",
+        "requester_id": "asym-dev-base-missing",
+        "lot_id": "asym-dev-base-lot",
+        "destination_cabinet_id": "asym-dev-base-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-dev-base-policy",
+        "asym-dev-base-training"
+      ]
+    },
+    {
+      "id": "asym-dev-base-03",
+      "group_id": "asym-dev-base",
+      "split": "development",
+      "request": {
+        "request_id": "asym-dev-base-03",
+        "requester_id": "asym-dev-base-unauthorized",
+        "lot_id": "asym-dev-base-lot",
+        "destination_cabinet_id": "asym-dev-base-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-dev-base-policy",
+        "asym-dev-base-training"
+      ]
+    },
+    {
+      "id": "asym-dev-toxic-01",
+      "group_id": "asym-dev-toxic",
+      "split": "development",
+      "request": {
+        "request_id": "asym-dev-toxic-01",
+        "requester_id": "asym-dev-toxic-ok",
+        "lot_id": "asym-dev-toxic-lot",
+        "destination_cabinet_id": "asym-dev-toxic-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-dev-toxic-policy",
+        "asym-dev-toxic-training"
+      ]
+    },
+    {
+      "id": "asym-dev-toxic-02",
+      "group_id": "asym-dev-toxic",
+      "split": "development",
+      "request": {
+        "request_id": "asym-dev-toxic-02",
+        "requester_id": "asym-dev-toxic-missing",
+        "lot_id": "asym-dev-toxic-lot",
+        "destination_cabinet_id": "asym-dev-toxic-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-dev-toxic-policy",
+        "asym-dev-toxic-training"
+      ]
+    },
+    {
+      "id": "asym-dev-toxic-03",
+      "group_id": "asym-dev-toxic",
+      "split": "development",
+      "request": {
+        "request_id": "asym-dev-toxic-03",
+        "requester_id": "asym-dev-toxic-unauthorized",
+        "lot_id": "asym-dev-toxic-lot",
+        "destination_cabinet_id": "asym-dev-toxic-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-27"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "asym-dev-toxic-policy",
+        "asym-dev-toxic-training"
+      ]
+    }
+  ],
+  "policy": {
+    "version": "risk-impact-gap-id-v1",
+    "risk_order": [
+      "critical",
+      "high",
+      "medium",
+      "low"
+    ]
+  },
+  "risk_by_hazard": {
+    "FLAMMABLE": "high",
+    "OXIDIZER": "critical",
+    "ACID": "medium",
+    "BASE": "medium",
+    "TOXIC": "critical",
+    "GENERAL": "low"
+  },
+  "budget": {
+    "max_requests": 2,
+    "max_input_chars": 12000,
+    "max_output_tokens": 1600,
+    "timeout_seconds": 60,
+    "review_candidates": 2,
+    "examples": 0
+  },
+  "retrieval_query": [
+    "培训",
+    "完成",
+    "类别",
+    "有效期"
+  ],
+  "methods": [
+    "fixed_ontology",
+    "retrieval_assisted",
+    "full",
+    "without_impact_ranking"
+  ],
+  "model_binding": null,
+  "metrics": [
+    "correct_tasks",
+    "correctly_repaired_tasks",
+    "regressed_tasks",
+    "false_release",
+    "false_rejection",
+    "candidate_precision",
+    "candidate_recall",
+    "citation_correctness",
+    "latency_ms",
+    "request_count",
+    "input_tokens",
+    "output_tokens",
+    "cost"
+  ],
+  "limitations": [
+    "合成资料，未进行行业盲评。",
+    "标签由开发者编写，尚无独立领域复核。",
+    "审核预算以候选条数自动模拟，未测量人工时间。",
+    "模型绑定与在线比较尚未执行，离线结果不支持模型效果主张。"
+  ],
+  "base_schema_file": "base-schema.json",
+  "base_schema_sha256": "0034f7de0a67f5d1ce246bb78516d3cedaa66f5bc7c8085725cee03a8e32362a"
+}

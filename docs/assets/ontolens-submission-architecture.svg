@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1510" viewBox="0 0 1400 1510" role="img" aria-labelledby="title description">
+  <title id="title">OntoLens 系统设计关系</title>
+  <desc id="description">设计关系图，不代表本轮真实执行轨迹。原始资料及OCR追加更正经来源哈希定位、有限schema或培训候选、明确核对和显式发布形成冻结版本，再由确定性程序核验并导出离线回放。模型仅提出候选、证据评分和引用复核；Nexent经分层Skill和MCP检索及核验，无发布或回滚入口。</desc>
+  <defs>
+    <style>
+      text{font-family:"Microsoft YaHei","微软雅黑","Noto Sans CJK SC",sans-serif;fill:#25323a}
+      .title{font-size:50px;font-weight:700}
+      .subtitle{font-size:32px;fill:#54636b}
+      .label{font-size:44px;font-weight:700}
+      .detail{font-size:32px;fill:#54636b}
+      .side-label{font-size:42px;font-weight:700}
+      .side-detail{font-size:32px}
+      .note{font-size:30px;fill:#54636b}
+      .main-node{fill:#fff;stroke:#d7dcda;stroke-width:3}
+      .main-line{fill:none;stroke:#25323a;stroke-width:5;stroke-linejoin:round;marker-end:url(#main-arrow)}
+      .assist-line{fill:none;stroke:#285fa1;stroke-width:4;stroke-dasharray:12 10;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#assist-arrow)}
+    </style>
+    <marker id="main-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#25323a"/></marker>
+    <marker id="assist-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#285fa1"/></marker>
+  </defs>
+  <rect width="1400" height="1510" fill="#fff"/>
+  <text x="70" y="78" class="title">OntoLens 系统设计关系</text>
+  <text x="70" y="132" class="subtitle">版本与证据主链 · 受限模型辅助</text>
+  <text x="1048" y="128" class="note" text-anchor="middle">设计关系图</text>
+  <text x="1250" y="128" class="note" text-anchor="middle">非执行轨迹</text>
+  <path d="M70 163H1330" stroke="#d7dcda" stroke-width="2"/>
+
+  <g aria-label="资料与版本主链">
+    <rect x="70" y="190" width="740" height="130" rx="10" class="main-node"/>
+    <text x="110" y="245" class="label">原始资料 / OCR追加更正</text>
+    <text x="110" y="295" class="detail">台账 · 制度 · 图片；保留原OCR</text>
+    <path d="M440 321V343" class="main-line"/>
+
+    <rect x="70" y="355" width="740" height="120" rx="10" class="main-node"/>
+    <text x="110" y="405" class="label">来源哈希与定位</text>
+    <text x="110" y="452" class="detail">原始字节 · SHA256 · 行号 / 像素框</text>
+    <path d="M440 476V498" class="main-line"/>
+
+    <rect x="70" y="510" width="740" height="130" rx="10" class="main-node"/>
+    <text x="110" y="565" class="label">有限 schema / 培训候选</text>
+    <text x="110" y="611" class="detail">类型 · 关系 · 属性 · 约束 / 补证</text>
+    <path d="M440 641V668" class="main-line"/>
+
+    <rect x="70" y="680" width="740" height="140" rx="10" fill="#fbf5e7" stroke="#8a640c" stroke-width="4"/>
+    <text x="110" y="735" class="label">核对后显式发布</text>
+    <text x="110" y="785" class="detail">来源 · 类型 · 有效期 · 影响预演</text>
+    <rect x="568" y="703" width="211" height="45" rx="6" fill="#fff" stroke="#8a640c" stroke-width="2"/>
+    <text x="674" y="735" font-size="28" text-anchor="middle" fill="#8a640c">发布唯一入口</text>
+    <path d="M440 821V848" class="main-line"/>
+
+    <rect x="70" y="860" width="740" height="120" rx="10" fill="#edf3fb" stroke="#285fa1" stroke-width="3"/>
+    <text x="110" y="910" class="label">冻结版本快照</text>
+    <text x="110" y="957" class="detail">schema · 事实 · 规则 · 来源</text>
+    <path d="M440 981V1003" class="main-line"/>
+
+    <rect x="70" y="1015" width="740" height="145" rx="10" class="main-node"/>
+    <text x="110" y="1065" class="label">确定性核验</text>
+    <text x="110" y="1107" font-size="32">ALLOW / DENY / LIMIT / ISOLATE</text>
+    <text x="110" y="1142" font-size="30" fill="#54636b">缺件：needs_review，decision=null</text>
+    <path d="M440 1161V1188" class="main-line"/>
+
+    <rect x="70" y="1200" width="740" height="120" rx="10" class="main-node"/>
+    <text x="110" y="1250" class="label">证据导出与离线回放</text>
+    <text x="110" y="1297" class="detail">原字节闭包 · 独立验算 · 回滚历史</text>
+  </g>
+
+  <g aria-label="模型辅助边界">
+    <rect x="940" y="380" width="390" height="260" rx="10" fill="#edf3fb" stroke="#285fa1" stroke-width="3"/>
+    <text x="980" y="435" class="side-label">模型辅助</text>
+    <text x="980" y="488" class="side-detail">通用模型 / JEV</text>
+    <text x="980" y="536" font-size="30">候选 / 评分 / 引用复核</text>
+    <text x="980" y="584" font-size="30" fill="#54636b">不发布；分数未校准</text>
+    <path d="M940 560H865V575H823" class="assist-line"/>
+    <text x="855" y="665" font-size="28" fill="#285fa1">仅提议</text>
+  </g>
+
+  <g aria-label="Nexent受限接口设计">
+    <rect x="940" y="905" width="390" height="255" rx="10" fill="#fff" stroke="#285fa1" stroke-width="3"/>
+    <text x="980" y="960" class="side-label">Nexent</text>
+    <text x="980" y="1012" font-size="32">分层 Skill → MCP</text>
+    <text x="980" y="1062" class="side-detail">检索 · 查询 · 核验</text>
+    <text x="980" y="1114" font-size="30" fill="#8a640c">无发布 / 回滚入口</text>
+    <path d="M1135 905V835H1360V335H850V415H823" class="assist-line"/>
+    <text x="1040" y="316" font-size="30" fill="#285fa1">来源检索 / 查询</text>
+    <path d="M940 1080H823" class="assist-line"/>
+    <text x="845" y="1063" font-size="28" fill="#285fa1">核验</text>
+  </g>
+
+  <path d="M70 1370H1330" stroke="#d7dcda" stroke-width="2"/>
+  <path d="M75 1410H145" class="main-line"/>
+  <text x="170" y="1421" class="note">版本主链</text>
+  <path d="M450 1410H530" class="assist-line"/>
+  <text x="555" y="1421" class="note">受限辅助或接口调用（设计）</text>
+  <text x="70" y="1478" class="note">图示不证明本轮模型编排成功；实际范围以冻结收据为准。</text>
+</svg>

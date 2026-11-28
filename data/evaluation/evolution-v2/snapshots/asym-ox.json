@@ -1,0 +1,104 @@
+{
+  "catalog": {
+    "people": {
+      "asym-ox-ok": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "OXIDIZER"
+        ]
+      },
+      "asym-ox-unauthorized": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "GENERAL"
+        ]
+      },
+      "asym-ox-missing-1": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "OXIDIZER"
+        ]
+      },
+      "asym-ox-missing-2": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "OXIDIZER"
+        ]
+      },
+      "asym-ox-expired-1": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "OXIDIZER"
+        ]
+      },
+      "asym-ox-expired-2": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "OXIDIZER"
+        ]
+      },
+      "asym-ox-wrongclass-1": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "OXIDIZER"
+        ]
+      },
+      "asym-ox-wrongclass-2": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "OXIDIZER"
+        ]
+      }
+    },
+    "chemicals": {
+      "asym-ox-material": {
+        "hazard_class": "OXIDIZER",
+        "per_issue_limit": 100,
+        "unit": "mL"
+      }
+    },
+    "lots": {
+      "asym-ox-lot": {
+        "chemical_id": "asym-ox-material",
+        "on_hand": 1000,
+        "status": "available"
+      },
+      "asym-ox-expired-lot": {
+        "chemical_id": "asym-ox-material",
+        "on_hand": 1000,
+        "status": "expired"
+      }
+    },
+    "cabinets": {
+      "asym-ox-cabinet": {
+        "allowed_classes": [
+          "OXIDIZER"
+        ]
+      }
+    }
+  },
+  "issues": {
+    "asym-ox-ok": [],
+    "asym-ox-unauthorized": [],
+    "asym-ox-missing-1": [],
+    "asym-ox-missing-2": [],
+    "asym-ox-expired-1": [],
+    "asym-ox-expired-2": [],
+    "asym-ox-wrongclass-1": [],
+    "asym-ox-wrongclass-2": []
+  },
+  "validity": {},
+  "person_evidence": {},
+  "provenance": {},
+  "rules": "deny_students: false\nincompatible_pairs:\n- - FLAMMABLE\n  - OXIDIZER\n- - ACID\n  - BASE\nsession_incompatibility: true\nstudent_fraction: 0.5\nversion: evolution-synthetic-rules-1\n",
+  "mode": "synthetic_demo",
+  "schema_version": "ontolens-snapshot-1"
+}

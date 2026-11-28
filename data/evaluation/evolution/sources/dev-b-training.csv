@@ -1,0 +1,6 @@
+id,person_id,hazard_classes,valid_from,valid_until
+dev-b-tr-ok,dev-b-ok,TOXIC,2025-01-01,2026-12-31
+dev-b-tr-expired,dev-b-expired,TOXIC,2025-01-01,2025-12-31
+dev-b-tr-wrongclass,dev-b-wrongclass,GENERAL,2025-01-01,2026-12-31
+dev-b-tr-unauthorized,dev-b-unauthorized,TOXIC,2025-01-01,2026-12-31
+dev-b-tr-banned,dev-b-banned,TOXIC,2025-01-01,2026-12-31

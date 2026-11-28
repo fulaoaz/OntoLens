@@ -1,0 +1,4 @@
+合成基准条文 asym-flam，版本 v2-flam-1；虚构站点 asym-flam。
+2026-01-01 至 2026-12-31，人员领用 FLAMMABLE 前须持有覆盖该项且在申请日有效的培训记录；该记录仅核验前置条件，不授予领用权限。
+规则映射：TrainingRecord 类型、completed_training 与 covers_class 关系、training_from 与 training_until 必填日期属性及 requires_valid_training 约束。
+仅供合成基准 asym-flam 测试使用，无现实机构背书。

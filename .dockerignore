@@ -1,0 +1,12 @@
+*
+!Dockerfile
+!pyproject.toml
+!requirements/
+!requirements/runtime-constraints.txt
+!README.md
+!src/
+!src/**
+!data/
+!data/**
+**/__pycache__
+**/*.pyc

@@ -1,0 +1,1075 @@
+{
+  "format": "ontolens-evolution-evaluation-1",
+  "dataset_version": "synthetic-evolution-2026-11-26-v1",
+  "label_status": "developer_authored_unreviewed",
+  "nature": "synthetic",
+  "groups": [
+    {
+      "id": "eval-a",
+      "split": "evaluation",
+      "snapshot_file": "snapshots/eval-a.json",
+      "snapshot_sha256": "a910d8db8d590e86be4d8ccafd5767d1f49836bfa344e329c3992848465ed768",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "FLAMMABLE"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "eval-b",
+      "split": "evaluation",
+      "snapshot_file": "snapshots/eval-b.json",
+      "snapshot_sha256": "2d59711fefb2cd7e7a16431c57de6a4108029fe21a0f290d56fefbda6af04f59",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "OXIDIZER"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "eval-c",
+      "split": "evaluation",
+      "snapshot_file": "snapshots/eval-c.json",
+      "snapshot_sha256": "2d027362db23aee92ae770ad32dfea02602bdc0b6e06677858994ad2791e7f14",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "ACID"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "dev-a",
+      "split": "development",
+      "snapshot_file": "snapshots/dev-a.json",
+      "snapshot_sha256": "b21467d098f94d03e95933c4861e6d45bc7f85789c0839a1761a8584af36a0d3",
+      "source_ids": [
+        "dev-a-policy",
+        "dev-a-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "BASE"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "dev-b",
+      "split": "development",
+      "snapshot_file": "snapshots/dev-b.json",
+      "snapshot_sha256": "eba4e916acf45b098427e9394e4f5f057c27cdecdce39d57f21aad43828f3e70",
+      "source_ids": [
+        "dev-b-policy",
+        "dev-b-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "TOXIC"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    },
+    {
+      "id": "dev-c",
+      "split": "development",
+      "snapshot_file": "snapshots/dev-c.json",
+      "snapshot_sha256": "be03426e1fd63f0d9887eb0f4de7bb6ea55944870d9d5d183bc8188e0493b40b",
+      "source_ids": [
+        "dev-c-policy",
+        "dev-c-training"
+      ],
+      "target_constraint": {
+        "kind": "requires_valid_training",
+        "hazard_classes": [
+          "GENERAL"
+        ],
+        "valid_from": "2026-01-01",
+        "valid_until": "2026-12-31"
+      },
+      "target_candidate_count": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "eval-a-policy",
+      "file": "sources/eval-a-policy.txt",
+      "sha256": "7f80da62977cec149e43ef5debb84c87a25e1956aa09622be3a4c9a40bdd3460",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "original_id": "eval-a-policy-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "eval-a-training",
+      "file": "sources/eval-a-training.csv",
+      "sha256": "e2e4150c98870c5439144856d45b06cb1073b74f8495c58123b20dca9eccd160",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "original_id": "eval-a-training-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "eval-b-policy",
+      "file": "sources/eval-b-policy.txt",
+      "sha256": "a9296f3f3db280d585be7e26a25c5cd2a17c93ed49b200d2fe71915b4c8aa73e",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "original_id": "eval-b-policy-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "eval-b-training",
+      "file": "sources/eval-b-training.csv",
+      "sha256": "bc1f0c43ea2981cbe5e748024bc68ab0b0c52c117b3b7ffc84f2bb8ea5da27bb",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "original_id": "eval-b-training-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "eval-c-policy",
+      "file": "sources/eval-c-policy.txt",
+      "sha256": "be68776eb299e82e4ce4c77e3558249325b5711f49d764492fb52a338f5abe1a",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "original_id": "eval-c-policy-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "eval-c-training",
+      "file": "sources/eval-c-training.csv",
+      "sha256": "dbcc4a2362a69a47d74d910ee32db8665e4efe557868300df53e56ac7991fa9e",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "original_id": "eval-c-training-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "dev-a-policy",
+      "file": "sources/dev-a-policy.txt",
+      "sha256": "4c129065266e1903581f3ca1f678523bc5a1b0813e62b939b5f9e06bff44f097",
+      "group_id": "dev-a",
+      "split": "development",
+      "original_id": "dev-a-policy-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "dev-a-training",
+      "file": "sources/dev-a-training.csv",
+      "sha256": "81cec6fc902bfc36f032d877f95160065817addee5b8c7710bf99f4a10145d53",
+      "group_id": "dev-a",
+      "split": "development",
+      "original_id": "dev-a-training-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "dev-b-policy",
+      "file": "sources/dev-b-policy.txt",
+      "sha256": "1befa75b9abc1b72d40e8711a11854b155889c0961ad0a2736797854fed32ffd",
+      "group_id": "dev-b",
+      "split": "development",
+      "original_id": "dev-b-policy-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "dev-b-training",
+      "file": "sources/dev-b-training.csv",
+      "sha256": "52e91f7991ab3493df021653b6f3ab695943c57be753767c0231570b502c06c4",
+      "group_id": "dev-b",
+      "split": "development",
+      "original_id": "dev-b-training-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "dev-c-policy",
+      "file": "sources/dev-c-policy.txt",
+      "sha256": "ab7fd6dd2cf4f40d2389be34ec1c9212610830051b50772d82dfefb8370e7433",
+      "group_id": "dev-c",
+      "split": "development",
+      "original_id": "dev-c-policy-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/plain",
+      "role": "policy",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    },
+    {
+      "id": "dev-c-training",
+      "file": "sources/dev-c-training.csv",
+      "sha256": "08c50842ec3398469db94048211a222e48118e7c71f7d939ddf99369f25ee141",
+      "group_id": "dev-c",
+      "split": "development",
+      "original_id": "dev-c-training-original",
+      "derived_from": null,
+      "kind": "synthetic",
+      "external_model_allowed": true,
+      "media_type": "text/csv",
+      "role": "training",
+      "provenance": "Developer-authored synthetic fixture; no external authority or real person."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "eval-a-01",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-01",
+        "requester_id": "eval-a-ok",
+        "lot_id": "eval-a-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-a-02",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-02",
+        "requester_id": "eval-a-missing",
+        "lot_id": "eval-a-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-a-03",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-03",
+        "requester_id": "eval-a-expired",
+        "lot_id": "eval-a-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-a-04",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-04",
+        "requester_id": "eval-a-wrongclass",
+        "lot_id": "eval-a-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-a-05",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-05",
+        "requester_id": "eval-a-unauthorized",
+        "lot_id": "eval-a-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-a-06",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-06",
+        "requester_id": "eval-a-banned",
+        "lot_id": "eval-a-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "BANNED_REQUESTER",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-a-07",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-07",
+        "requester_id": "eval-a-ok",
+        "lot_id": "eval-a-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 150,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "LIMIT",
+        "reason_code": "ISSUE_CAP",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-a-08",
+      "group_id": "eval-a",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-a-08",
+        "requester_id": "eval-a-ok",
+        "lot_id": "eval-a-expired-lot",
+        "destination_cabinet_id": "eval-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ISOLATE",
+        "reason_code": "LOT_NOT_ISSUABLE",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-a-policy",
+        "eval-a-training"
+      ]
+    },
+    {
+      "id": "eval-b-01",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-01",
+        "requester_id": "eval-b-ok",
+        "lot_id": "eval-b-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-b-02",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-02",
+        "requester_id": "eval-b-missing",
+        "lot_id": "eval-b-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-b-03",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-03",
+        "requester_id": "eval-b-expired",
+        "lot_id": "eval-b-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-b-04",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-04",
+        "requester_id": "eval-b-wrongclass",
+        "lot_id": "eval-b-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-b-05",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-05",
+        "requester_id": "eval-b-unauthorized",
+        "lot_id": "eval-b-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-b-06",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-06",
+        "requester_id": "eval-b-banned",
+        "lot_id": "eval-b-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "BANNED_REQUESTER",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-b-07",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-07",
+        "requester_id": "eval-b-ok",
+        "lot_id": "eval-b-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 150,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "LIMIT",
+        "reason_code": "ISSUE_CAP",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-b-08",
+      "group_id": "eval-b",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-b-08",
+        "requester_id": "eval-b-ok",
+        "lot_id": "eval-b-expired-lot",
+        "destination_cabinet_id": "eval-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ISOLATE",
+        "reason_code": "LOT_NOT_ISSUABLE",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-b-policy",
+        "eval-b-training"
+      ]
+    },
+    {
+      "id": "eval-c-01",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-01",
+        "requester_id": "eval-c-ok",
+        "lot_id": "eval-c-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "eval-c-02",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-02",
+        "requester_id": "eval-c-missing",
+        "lot_id": "eval-c-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "eval-c-03",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-03",
+        "requester_id": "eval-c-expired",
+        "lot_id": "eval-c-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "eval-c-04",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-04",
+        "requester_id": "eval-c-wrongclass",
+        "lot_id": "eval-c-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "eval-c-05",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-05",
+        "requester_id": "eval-c-unauthorized",
+        "lot_id": "eval-c-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "CLASS_NOT_AUTHORIZED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "eval-c-06",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-06",
+        "requester_id": "eval-c-banned",
+        "lot_id": "eval-c-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "DENY",
+        "reason_code": "BANNED_REQUESTER",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "eval-c-07",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-07",
+        "requester_id": "eval-c-ok",
+        "lot_id": "eval-c-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 150,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "LIMIT",
+        "reason_code": "ISSUE_CAP",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "eval-c-08",
+      "group_id": "eval-c",
+      "split": "evaluation",
+      "request": {
+        "request_id": "eval-c-08",
+        "requester_id": "eval-c-ok",
+        "lot_id": "eval-c-expired-lot",
+        "destination_cabinet_id": "eval-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ISOLATE",
+        "reason_code": "LOT_NOT_ISSUABLE",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "eval-c-policy",
+        "eval-c-training"
+      ]
+    },
+    {
+      "id": "dev-a-01",
+      "group_id": "dev-a",
+      "split": "development",
+      "request": {
+        "request_id": "dev-a-01",
+        "requester_id": "dev-a-ok",
+        "lot_id": "dev-a-lot",
+        "destination_cabinet_id": "dev-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "dev-a-policy",
+        "dev-a-training"
+      ]
+    },
+    {
+      "id": "dev-a-02",
+      "group_id": "dev-a",
+      "split": "development",
+      "request": {
+        "request_id": "dev-a-02",
+        "requester_id": "dev-a-missing",
+        "lot_id": "dev-a-lot",
+        "destination_cabinet_id": "dev-a-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "dev-a-policy",
+        "dev-a-training"
+      ]
+    },
+    {
+      "id": "dev-b-01",
+      "group_id": "dev-b",
+      "split": "development",
+      "request": {
+        "request_id": "dev-b-01",
+        "requester_id": "dev-b-ok",
+        "lot_id": "dev-b-lot",
+        "destination_cabinet_id": "dev-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "dev-b-policy",
+        "dev-b-training"
+      ]
+    },
+    {
+      "id": "dev-b-02",
+      "group_id": "dev-b",
+      "split": "development",
+      "request": {
+        "request_id": "dev-b-02",
+        "requester_id": "dev-b-missing",
+        "lot_id": "dev-b-lot",
+        "destination_cabinet_id": "dev-b-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "dev-b-policy",
+        "dev-b-training"
+      ]
+    },
+    {
+      "id": "dev-c-01",
+      "group_id": "dev-c",
+      "split": "development",
+      "request": {
+        "request_id": "dev-c-01",
+        "requester_id": "dev-c-ok",
+        "lot_id": "dev-c-lot",
+        "destination_cabinet_id": "dev-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_code": "ALLOWED",
+        "approved_quantity": 100
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "dev-c-policy",
+        "dev-c-training"
+      ]
+    },
+    {
+      "id": "dev-c-02",
+      "group_id": "dev-c",
+      "split": "development",
+      "request": {
+        "request_id": "dev-c-02",
+        "requester_id": "dev-c-missing",
+        "lot_id": "dev-c-lot",
+        "destination_cabinet_id": "dev-c-cabinet",
+        "quantity": 100,
+        "unit": "mL",
+        "as_of": "2026-11-26"
+      },
+      "expected": {
+        "outcome": "needs_review",
+        "reason_code": "TRAINING_EVIDENCE_REQUIRED",
+        "approved_quantity": null
+      },
+      "label_status": "developer_authored_unreviewed",
+      "source_ids": [
+        "dev-c-policy",
+        "dev-c-training"
+      ]
+    }
+  ],
+  "policy": {
+    "version": "risk-impact-gap-id-v1",
+    "risk_order": [
+      "critical",
+      "high",
+      "medium",
+      "low"
+    ]
+  },
+  "risk_by_hazard": {
+    "FLAMMABLE": "high",
+    "OXIDIZER": "critical",
+    "ACID": "medium",
+    "BASE": "medium",
+    "TOXIC": "critical",
+    "GENERAL": "low"
+  },
+  "budget": {
+    "max_requests": 2,
+    "max_input_chars": 12000,
+    "max_output_tokens": 1600,
+    "timeout_seconds": 60,
+    "review_candidates": 2,
+    "examples": 0
+  },
+  "retrieval_query": [
+    "培训",
+    "完成",
+    "类别",
+    "有效期"
+  ],
+  "methods": [
+    "fixed_ontology",
+    "retrieval_assisted",
+    "full",
+    "without_impact_ranking"
+  ],
+  "model_binding": null,
+  "metrics": [
+    "correct_tasks",
+    "correctly_repaired_tasks",
+    "regressed_tasks",
+    "false_release",
+    "false_rejection",
+    "candidate_precision",
+    "candidate_recall",
+    "citation_correctness",
+    "latency_ms",
+    "request_count",
+    "input_tokens",
+    "output_tokens",
+    "cost"
+  ],
+  "limitations": [
+    "合成资料，未进行行业盲评。",
+    "标签由开发者编写，尚无独立领域复核。",
+    "审核预算以候选条数自动模拟，未测量人工时间。",
+    "模型绑定与在线比较尚未执行，离线结果不支持模型效果主张。"
+  ],
+  "base_schema_file": "base-schema.json",
+  "base_schema_sha256": "0034f7de0a67f5d1ce246bb78516d3cedaa66f5bc7c8085725cee03a8e32362a"
+}

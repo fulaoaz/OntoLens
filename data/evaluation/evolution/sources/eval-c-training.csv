@@ -1,0 +1,6 @@
+id,person_id,hazard_classes,valid_from,valid_until
+eval-c-tr-ok,eval-c-ok,ACID,2025-01-01,2026-12-31
+eval-c-tr-expired,eval-c-expired,ACID,2025-01-01,2025-12-31
+eval-c-tr-wrongclass,eval-c-wrongclass,GENERAL,2025-01-01,2026-12-31
+eval-c-tr-unauthorized,eval-c-unauthorized,ACID,2025-01-01,2026-12-31
+eval-c-tr-banned,eval-c-banned,ACID,2025-01-01,2026-12-31

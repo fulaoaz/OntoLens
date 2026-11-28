@@ -1,0 +1,152 @@
+{
+  "format": "ontolens-source-policy-1",
+  "root_files": [
+    ".gitignore",
+    ".gitattributes",
+    ".env.example",
+    "README.md",
+    "START_HERE.md",
+    "docs/assets/ontolens-workbench.png",
+    "design.md",
+    "CHANGELOG.md",
+    "pyproject.toml",
+    "requirements.txt",
+    "setup-local.ps1",
+    "start-demo.ps1",
+    "start-workbench.ps1",
+    "start-operational.ps1",
+    "Dockerfile",
+    ".dockerignore",
+    "setup-local.sh",
+    "start-workbench.sh",
+    "start-demo.sh",
+    "requirements/runtime-constraints.txt",
+    ".gitea/workflows/ci.yaml",
+    "requirements/validation-constraints.txt",
+    "docs/assets/ontolens-submission-architecture.svg",
+    "docs/assets/ontolens-submission-architecture.png"
+  ],
+  "trees": [
+    {
+      "path": "src",
+      "suffixes": [
+        ".py",
+        ".html",
+        ".css",
+        ".js",
+        ".svg",
+        ".png",
+        ".webp",
+        ".ico"
+      ],
+      "names": []
+    },
+    {
+      "path": "tests",
+      "suffixes": [
+        ".py",
+        ".json",
+        ".yaml",
+        ".txt",
+        ".csv",
+        ".md",
+        ".png",
+        ".pdf"
+      ],
+      "names": []
+    },
+    {
+      "path": "data",
+      "suffixes": [
+        ".yaml",
+        ".yml",
+        ".json",
+        ".txt",
+        ".csv",
+        ".md",
+        ".png"
+      ],
+      "names": []
+    },
+    {
+      "path": "scripts",
+      "suffixes": [
+        ".py",
+        ".json",
+        ".ps1",
+        ".sh"
+      ],
+      "names": []
+    },
+    {
+      "path": "skills",
+      "suffixes": [
+        ".md",
+        ".py",
+        ".json",
+        ".yaml"
+      ],
+      "names": []
+    },
+    {
+      "path": "nexent",
+      "suffixes": [
+        ".md",
+        ".json",
+        ".yaml",
+        ".ps1",
+        ".example"
+      ],
+      "names": []
+    },
+    {
+      "path": "docs",
+      "suffixes": [
+        ".md"
+      ],
+      "names": []
+    },
+    {
+      "path": "deploy",
+      "suffixes": [
+        ".yaml",
+        ".md"
+      ],
+      "names": []
+    },
+    {
+      "path": "design",
+      "suffixes": [
+        ".md",
+        ".json",
+        ".yaml"
+      ],
+      "names": []
+    }
+  ],
+  "evidence_files": [
+    "artifacts/local-validation-report.json",
+    "artifacts/workbench-select-interaction-report.json",
+    "artifacts/workbench-date-interaction-report.json",
+    "artifacts/synthetic-evaluation-report.json",
+    "artifacts/synthetic-counterfactual-report.json",
+    "artifacts/ontolens-evidence-export-ready.json",
+    "artifacts/ontolens-evidence-export-needs-review.json",
+    "artifacts/operational-deployment-20261009-ontolens.json",
+    "artifacts/ontolens-nexent-agent.zip"
+  ],
+  "allowed_archives": [
+    "artifacts/ontolens-nexent-agent.zip"
+  ],
+  "required_files": [
+    ".gitignore",
+    ".gitattributes",
+    ".env.example",
+    "README.md",
+    "pyproject.toml",
+    "src/ontolens/__init__.py",
+    "scripts/check_source_release.py",
+    "scripts/source-release-policy.json",
+    "artifacts/ontolens-nexent-agent.zip"
+  ]
+}

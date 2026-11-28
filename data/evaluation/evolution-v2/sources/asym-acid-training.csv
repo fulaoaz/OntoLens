@@ -1,0 +1,4 @@
+id,person_id,hazard_classes,valid_from,valid_until
+asym-acid-tr-ok,asym-acid-ok,ACID,2025-01-01,2026-12-31
+asym-acid-tr-unauthorized,asym-acid-unauthorized,ACID,2025-01-01,2026-12-31
+asym-acid-expired-tr,asym-acid-expired,ACID,2025-01-01,2025-12-31

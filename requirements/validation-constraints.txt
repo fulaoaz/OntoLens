@@ -1,0 +1,10 @@
+# Validation tool versions used for the submission candidate.
+# Apply alongside runtime-constraints.txt.
+pytest==9.2.0
+playwright==1.65.2
+greenlet==3.5.6
+pluggy==1.7.0
+iniconfig==2.3.1
+pygments==2.21.0
+colorama==0.4.6
+pywin32==312; sys_platform == "win32"

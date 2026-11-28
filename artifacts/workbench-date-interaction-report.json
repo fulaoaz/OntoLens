@@ -1,0 +1,52 @@
+{
+  "format": "ontolens-ui-qa-1",
+  "status": "passed",
+  "observed_at": "2026-11-27T15:32:08.880233+00:00",
+  "scope": "Isolated synthetic Playwright fixtures; not live industry, real device or screen reader validation",
+  "tests": 6,
+  "failures": 0,
+  "errors": 0,
+  "page_errors": 0,
+  "external_browser_requests": 0,
+  "static_sha256": {
+    "app.js": "485e51bab76ff3c66ccc6eca8693d131bb57bf35f8e765b0ae8f56750ab376f0",
+    "style.css": "452e65e7eb5274587a33d1d1e6b3d5a3625b51c0ff2a8e7959ec6704832f89b2",
+    "index.html": "1e6c84e9885df5cd8d15b6ac461acf5102930ad8fdd4d4966611fda3550e0a4d",
+    "date-controls.js": "790189234381a3bf33bf930c88067d925b44441c41fea58bb5817b154a48bded"
+  },
+  "test_sha256": "ef84c3c1e382d42ca60edfea1a38d719af2ef53b3b37760e10fc295cc48dc89f",
+  "validation_command": ".venv/Scripts/python.exe -m pytest -q",
+  "cases": [
+    {
+      "name": "test_native_iso_authority_and_all_date_fields",
+      "status": "passed",
+      "seconds": 2.582
+    },
+    {
+      "name": "test_panel_dialog_grid_header_navigation_and_keyboard",
+      "status": "passed",
+      "seconds": 3.186
+    },
+    {
+      "name": "test_bounds_required_invalid_input_and_focus_recovery",
+      "status": "passed",
+      "seconds": 2.926
+    },
+    {
+      "name": "test_leap_year_month_year_and_timezone_safe_calendar_value",
+      "status": "passed",
+      "seconds": 2.788
+    },
+    {
+      "name": "test_mobile_dismissal_resize_scroll_screenshots_and_motion",
+      "status": "passed",
+      "seconds": 3.613
+    },
+    {
+      "name": "test_date_interactions_make_no_api_writes",
+      "status": "passed",
+      "seconds": 3.052
+    }
+  ],
+  "api_write_requests": 0
+}

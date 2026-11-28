@@ -1,0 +1,64 @@
+{
+  "catalog": {
+    "people": {
+      "asym-dev-toxic-ok": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "TOXIC"
+        ]
+      },
+      "asym-dev-toxic-unauthorized": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "GENERAL"
+        ]
+      },
+      "asym-dev-toxic-missing": {
+        "role": "teacher",
+        "banned": false,
+        "classes": [
+          "TOXIC"
+        ]
+      }
+    },
+    "chemicals": {
+      "asym-dev-toxic-material": {
+        "hazard_class": "TOXIC",
+        "per_issue_limit": 100,
+        "unit": "mL"
+      }
+    },
+    "lots": {
+      "asym-dev-toxic-lot": {
+        "chemical_id": "asym-dev-toxic-material",
+        "on_hand": 1000,
+        "status": "available"
+      },
+      "asym-dev-toxic-expired-lot": {
+        "chemical_id": "asym-dev-toxic-material",
+        "on_hand": 1000,
+        "status": "expired"
+      }
+    },
+    "cabinets": {
+      "asym-dev-toxic-cabinet": {
+        "allowed_classes": [
+          "TOXIC"
+        ]
+      }
+    }
+  },
+  "issues": {
+    "asym-dev-toxic-ok": [],
+    "asym-dev-toxic-unauthorized": [],
+    "asym-dev-toxic-missing": []
+  },
+  "validity": {},
+  "person_evidence": {},
+  "provenance": {},
+  "rules": "deny_students: false\nincompatible_pairs:\n- - FLAMMABLE\n  - OXIDIZER\n- - ACID\n  - BASE\nsession_incompatibility: true\nstudent_fraction: 0.5\nversion: evolution-synthetic-rules-1\n",
+  "mode": "synthetic_demo",
+  "schema_version": "ontolens-snapshot-1"
+}

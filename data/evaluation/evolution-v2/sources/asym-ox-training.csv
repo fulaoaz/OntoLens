@@ -1,0 +1,7 @@
+id,person_id,hazard_classes,valid_from,valid_until
+asym-ox-tr-ok,asym-ox-ok,OXIDIZER,2025-01-01,2026-12-31
+asym-ox-tr-unauthorized,asym-ox-unauthorized,OXIDIZER,2025-01-01,2026-12-31
+asym-ox-expired-1-tr,asym-ox-expired-1,OXIDIZER,2025-01-01,2025-12-31
+asym-ox-expired-2-tr,asym-ox-expired-2,OXIDIZER,2025-01-01,2025-12-31
+asym-ox-wrongclass-1-tr,asym-ox-wrongclass-1,GENERAL,2025-01-01,2026-12-31
+asym-ox-wrongclass-2-tr,asym-ox-wrongclass-2,GENERAL,2025-01-01,2026-12-31

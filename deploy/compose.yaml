@@ -1,0 +1,30 @@
+services:
+  ontolens:
+    build:
+      context: ..
+      args:
+        INSTALL_OCR: ${ONTOLENS_INSTALL_OCR:-false}
+    image: ontolens:0.5.0rc1
+    ports:
+      - "127.0.0.1:${ONTOLENS_PORT:-8768}:8768"
+    env_file:
+      - path: ../.env
+        required: false
+    environment:
+      ONTOLENS_DB: /state/workbench.sqlite3
+      ONTOLENS_AUTH_FILE: /config/accounts.json
+      ONTOLENS_SESSION_DB: /state/access.sqlite3
+      ONTOLENS_WORKSPACE_MODE: operational
+    volumes:
+      - ontolens-state:/state
+      - ../.runtime/operational:/config:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+volumes:
+  ontolens-state:

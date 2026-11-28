@@ -1,0 +1,4 @@
+合成开发集条文 asym-dev-toxic，版本 v2-dev-toxic-1；适用虚构开发实验室 asym-dev-toxic。
+2026-01-01 至 2026-12-31，人员申请领用 TOXIC 类别前需具有覆盖该类别且在申请日期有效的培训完成凭证；培训仅作前置核验，不赋权。
+该开发集规范对应 TrainingRecord 类型、completed_training 与 covers_class 关系、training_from/training_until 必填属性及 requires_valid_training 约束。
+合成开发专用资料 asym-dev-toxic，与评估集严格隔离。
